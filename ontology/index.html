@@ -1,0 +1,254 @@
+<!doctype html><html lang=en><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Ontology · confref</title><meta name=description content=" The source of this page is the repository confref-ontology. The ontology is also the dataset confref-ontology; the namespace https://id.confref.org/ontology/ …"><meta name=theme-color content="#ffffff" media="(prefers-color-scheme: light)"><meta name=theme-color content="#0e1419" media="(prefers-color-scheme: dark)"><link rel=icon href=/img/confref-mark.svg type=image/svg+xml><link rel=preload href=/fonts/manrope-latin.woff2 as=font type=font/woff2 crossorigin><link rel=stylesheet href=/css/main.min.a4eaa03d8a829dd00a9c9ee7ba5e105d7b0d93037deebf312d9fbb9170f14a29.css integrity="sha256-pOqgPYqCndAKnJ7nul4QXXsNkwN97r8xLZ+7kXDxSik="><link rel=canonical href=https://www.confref.org/ontology/></head><body><a class=skip href=#main>Skip to content</a><header class=site-header><div class=wrap><a class=brand href=/ aria-label="confref, home"><img src=/img/confref-mark.svg alt width=34 height=34><span class=wordmark>conf<span class=ref>ref</span></span></a><nav class=nav aria-label=Main><ul><li><a href=/datasets/>Datasets</a></li><li><a href=/identifiers/>Identifiers</a></li><li><a href=/about/>About</a></li><li class=to-labs><a href=https://labs.confref.org/ title="Search, map, SPARQL and APIs on labs.confref.org (beta)"><span class=labs-pill>labs</span> Search and map</a></li></ul></nav><details class=menu><summary aria-label=Menu>Menu</summary><nav aria-label="Main (mobile)"><ul><li><a href=/datasets/>Datasets</a></li><li><a href=/identifiers/>Identifiers</a></li><li><a href=/about/>About</a></li><li class=to-labs><a href=https://labs.confref.org/ title="Search, map, SPARQL and APIs on labs.confref.org (beta)"><span class=labs-pill>labs</span> Search and map</a></li></ul></nav></details></div></header><main id=main><div class=wrap><header class=page-head><div class=eyebrow>Classes and properties</div><h1>Ontology</h1><p class=lead>The terms of the confref data: the classes and properties of confref, and how confref uses the terms of other vocabularies.</p></header><article class=prose><p>The source of this page is the repository <a href=https://github.com/confref/confref-ontology>confref-ontology</a>. The ontology is also the dataset
+<a href=../datasets/confref-ontology/>confref-ontology</a>; the namespace <code>https://id.confref.org/ontology/</code> gives this page to
+a browser and the Turtle file to a linked data client.</p><p>Namespace: <code>https://id.confref.org/ontology/</code> (prefix <code>cr:</code>). The Turtle file <a href=https://github.com/confref/confref-ontology/blob/main/confref-ontology.ttl>confref-ontology.ttl</a> is generated from the code blocks of this document.</p><p>Status: published 2026-11-09 as the dataset <code>confref-ontology</code> (one version per change, on archive.confref.org and in
+the SPARQL endpoint of labs.confref.org); terms can still be added and changed.</p><h2 id=terms>Terms</h2><ul><li><strong>Describing terms:</strong> <a href=#label><code>cr:label</code></a> · <a href=#comment><code>cr:comment</code></a></li><li><strong>Series and events:</strong> <a href=#Series><code>cr:Series</code></a> · <a href=#Event><code>cr:Event</code></a> · <a href=#inSeries><code>cr:inSeries</code></a> · <a href=#heldAt><code>cr:heldAt</code></a> · <a href=#jointWith><code>cr:jointWith</code></a> · <a href=#colocatedWith><code>cr:colocatedWith</code></a></li><li><strong>Facts of an event:</strong> <a href=#edition><code>cr:edition</code></a> · <a href=#Edition><code>cr:Edition</code></a> · <a href=#hasEdition><code>cr:hasEdition</code></a> · <a href=#editionOf><code>cr:editionOf</code></a> · <a href=#editionNumber><code>cr:editionNumber</code></a> · <a href=#eventType><code>cr:eventType</code></a> · <a href=#schema-eventStatus><code>schema:eventStatus</code></a> · <a href=#schema-eventAttendanceMode><code>schema:eventAttendanceMode</code></a> · <a href=#schema-superEvent><code>schema:superEvent</code></a> · <a href=#skos-closeMatch><code>skos:closeMatch</code></a></li><li><strong>Places, dates, websites, proceedings:</strong> <a href=#schema-location><code>schema:location</code></a> · <a href=#schema-startDate><code>schema:startDate</code></a> · <a href=#year><code>cr:year</code></a> · <a href=#schema-endDate><code>schema:endDate</code></a> · <a href=#schema-url><code>schema:url</code></a> · <a href=#proceedings><code>cr:proceedings</code></a></li><li><strong>Academic fields and disciplines:</strong> <a href=#field><code>cr:field</code></a> · <a href=#discipline><code>cr:discipline</code></a></li><li><strong>Ratings:</strong> <a href=#Rating><code>cr:Rating</code></a> · <a href=#ratingOf><code>cr:ratingOf</code></a> · <a href=#ratingSystem><code>cr:ratingSystem</code></a> · <a href=#ratingValue><code>cr:ratingValue</code></a> · <a href=#dcterms-date><code>dcterms:date</code></a></li><li><strong>Identity and history:</strong> <a href=#sameAs><code>cr:sameAs</code></a> · <a href=#mergedInto><code>cr:mergedInto</code></a> · <a href=#mergeDate><code>cr:mergeDate</code></a> · <a href=#splitInto><code>cr:splitInto</code></a> · <a href=#splitDate><code>cr:splitDate</code></a> · <a href=#retiredDate><code>cr:retiredDate</code></a> · <a href=#owl-sameAs><code>owl:sameAs</code></a></li><li><strong>Statistics of datasets:</strong> <a href=#currentSubjects><code>cr:currentSubjects</code></a></li></ul><h2 id=what-this-document-describes>What this document describes</h2><p>The <strong>common layer</strong> of the confref data: the classes and properties used by the identifier set <code>ids</code> (the series and
+events behind the landing pages) and by our linksets, our own and those of other vocabularies. The model is described
+in confref-data decision 0013.</p><p>Own terms are defined with <code>rdfs:label</code> and <code>rdfs:comment</code>. Terms of other vocabularies are described only with
+<code>cr:label</code> and <code>cr:comment</code>; their definitions stay with their vocabularies. Our own terms are added only where no
+term of another vocabulary fits.</p><p>The vocabularies of single sources are documented by the sources or by the vocabulary files of their datasets (dblp:
+the dblp ontology; Wikidata: direct properties <code>wdt:</code>; GND: the GND Ontology; ConfIDent: the file
+<code>confident-vocabulary.ttl.gz</code> of the dataset <code>confident</code>; the Springer LOD ontology: the file
+<code>springer-lod-ontology.ttl.gz</code> of the dataset <code>springer-lod</code>).</p><h2 id=namespaces>Namespaces</h2><pre tabindex=0><code>@prefix rdf: &lt;http://www.w3.org/1999/02/22-rdf-syntax-ns#&gt; .
+@prefix rdfs: &lt;http://www.w3.org/2000/01/rdf-schema#&gt; .
+@prefix owl: &lt;http://www.w3.org/2002/07/owl#&gt; .
+@prefix xsd: &lt;http://www.w3.org/2001/XMLSchema#&gt; .
+@prefix dcterms: &lt;http://purl.org/dc/terms/&gt; .
+@prefix schema: &lt;http://schema.org/&gt; .
+@prefix skos: &lt;http://www.w3.org/2004/02/skos/core#&gt; .
+@prefix obo: &lt;http://purl.obolibrary.org/obo/&gt; .
+@prefix cr: &lt;https://id.confref.org/ontology/&gt; .
+
+&lt;https://id.confref.org/ontology/&gt;
+    a owl:Ontology ;
+    rdfs:label &#34;confref ontology&#34;@en ;
+    dcterms:license &lt;https://creativecommons.org/publicdomain/zero/1.0/&gt; .
+</code></pre><h2 id=describing-terms>Describing terms</h2><p>Interfaces take the label of a term from <code>cr:label</code> (for our own terms: <code>rdfs:label</code>), so that they show our label
+even when the original vocabulary is loaded as well.</p><h3 id=label>cr:label</h3><pre tabindex=0><code>cr:label
+    a owl:AnnotationProperty ;
+    rdfs:label &#34;label (confref)&#34;@en ;
+    rdfs:comment &#34;The label confref uses for a term in its interfaces.&#34;@en ;
+    rdfs:subPropertyOf rdfs:label .
+</code></pre><h3 id=comment>cr:comment</h3><pre tabindex=0><code>cr:comment
+    a owl:AnnotationProperty ;
+    rdfs:label &#34;usage note (confref)&#34;@en ;
+    rdfs:comment &#34;How confref uses a term.&#34;@en ;
+    rdfs:subPropertyOf rdfs:comment .
+</code></pre><h2 id=series-and-events>Series and events</h2><p>A series is a sequence of recurring events under one name: a conference, workshop or symposium series. An event is
+one meeting: a conference, workshop or symposium, a joint or federated event (confref-data decisions 0013, 0017).</p><p>The relations are many-to-many:</p><ul><li><code>cr:inSeries</code>: the series of an event. A joint conference that is branded and run as one event belongs to the
+series of each partner.</li><li><code>cr:heldAt</code>: the larger event an event is part of or hosted by: a workshop at its main conference, the partner
+conferences of a joint conference that presents as a collection, a conference at a federated event. The series of
+an event is independent of the series of its host.</li><li><code>cr:jointWith</code>, <code>cr:colocatedWith</code>: separate events held together (joint organisation or programme), or at the same
+place and time with programmes of their own. Both are symmetric.</li></ul><p>The sources record joint conferences in each of these ways, and confref keeps the way of the source. The same joint
+conference can appear as one event in two series and as two events joint with each other; the links show how they
+are connected.</p><p>schema.org and AEON define a series as a kind of event. confref keeps the two levels apart, so its classes are its
+own, with schema.org&rsquo;s as superclasses. The terms of AEON (the Academic Event Ontology,
+<code>http://purl.obolibrary.org/obo/AEON_…</code>, also used by ConfIDent) are recorded as close matches.</p><h3 id=Series>cr:Series</h3><pre tabindex=0><code>cr:Series
+    a owl:Class ;
+    rdfs:label &#34;series&#34;@en ;
+    rdfs:comment &#34;A sequence of recurring academic events under one name (conference, workshop or symposium series), identified by https://id.confref.org/series/&lt;id&gt;.&#34;@en ;
+    rdfs:subClassOf schema:EventSeries ;
+    skos:closeMatch obo:AEON_0000002 .
+</code></pre><h3 id=Event>cr:Event</h3><pre tabindex=0><code>cr:Event
+    a owl:Class ;
+    rdfs:label &#34;event&#34;@en ;
+    rdfs:comment &#34;One academic meeting (conference, workshop, symposium, joint or federated event) at one time, in one place or online, identified by https://id.confref.org/event/&lt;id&gt;. Not a series, not a proceedings volume.&#34;@en ;
+    rdfs:subClassOf schema:Event ;
+    owl:disjointWith cr:Series ;
+    skos:closeMatch obo:AEON_0000001 .
+</code></pre><h3 id=inSeries>cr:inSeries</h3><pre tabindex=0><code>cr:inSeries
+    a owl:ObjectProperty ;
+    rdfs:label &#34;in series&#34;@en ;
+    rdfs:comment &#34;The series an event belongs to. An event can belong to several series: a joint conference that is branded and run as one event belongs to the series of each partner.&#34;@en ;
+    rdfs:domain cr:Event ;
+    rdfs:range cr:Series ;
+    rdfs:subPropertyOf schema:superEvent ;
+    skos:closeMatch obo:AEON_0000084 .
+</code></pre><h3 id=heldAt>cr:heldAt</h3><pre tabindex=0><code>cr:heldAt
+    a owl:ObjectProperty ;
+    rdfs:label &#34;held at&#34;@en ;
+    rdfs:comment &#34;The larger event an event is part of or hosted by: a workshop at its main conference, a partner conference of a joint conference that presents as a collection of conferences, a conference at a federated event. The series of an event is independent of the series of its host.&#34;@en ;
+    rdfs:domain cr:Event ;
+    rdfs:range cr:Event ;
+    rdfs:subPropertyOf schema:superEvent ;
+    skos:closeMatch obo:AEON_0000178 .
+</code></pre><h3 id=jointWith>cr:jointWith</h3><pre tabindex=0><code>cr:jointWith
+    a owl:ObjectProperty, owl:SymmetricProperty ;
+    rdfs:label &#34;joint with&#34;@en ;
+    rdfs:comment &#34;Separate events that are held together, with joint organisation or a joint programme (as a source states it; a joint conference that is one event is one event in several series instead).&#34;@en ;
+    rdfs:domain cr:Event ;
+    rdfs:range cr:Event ;
+    skos:closeMatch obo:AEON_0000083 .
+</code></pre><h3 id=colocatedWith>cr:colocatedWith</h3><pre tabindex=0><code>cr:colocatedWith
+    a owl:ObjectProperty, owl:SymmetricProperty ;
+    rdfs:label &#34;co-located with&#34;@en ;
+    rdfs:comment &#34;Separate events at the same place and time, each with a programme of its own.&#34;@en ;
+    rdfs:domain cr:Event ;
+    rdfs:range cr:Event ;
+    skos:closeMatch obo:AEON_0000082 .
+</code></pre><h2 id=facts-of-an-event>Facts of an event</h2><p>The edition number, the status, the attendance mode and the type of an event (confref-data decision 0016). The
+edition number is per series: <code>cr:edition</code> when the event belongs to one series, otherwise one <code>cr:Edition</code> per
+series.</p><pre><code>&lt;https://id.confref.org/event/e10a0bm&gt;
+    cr:inSeries &lt;https://id.confref.org/series/s10000y&gt;, &lt;https://id.confref.org/series/s1000b8&gt; ;
+    cr:hasEdition &lt;https://id.confref.org/event/e10a0bm/edition/s10000y&gt;,
+                  &lt;https://id.confref.org/event/e10a0bm/edition/s1000b8&gt; .
+
+&lt;https://id.confref.org/event/e10a0bm/edition/s10000y&gt;
+    a cr:Edition ;
+    cr:editionOf &lt;https://id.confref.org/series/s10000y&gt; ;
+    cr:editionNumber 29 .
+</code></pre><h3 id=edition>cr:edition</h3><pre tabindex=0><code>cr:edition
+    a owl:DatatypeProperty ;
+    rdfs:label &#34;edition&#34;@en ;
+    rdfs:comment &#34;The edition number of an event in its series, when it belongs to one series. An event in several series has a cr:Edition per series instead.&#34;@en ;
+    rdfs:domain cr:Event ;
+    rdfs:range xsd:integer ;
+    skos:closeMatch obo:AEON_0000140 .
+</code></pre><h3 id=Edition>cr:Edition</h3><pre tabindex=0><code>cr:Edition
+    a owl:Class ;
+    rdfs:label &#34;edition&#34;@en ;
+    rdfs:comment &#34;The place of an event in one of its series: the series (cr:editionOf) and the edition number (cr:editionNumber).&#34;@en .
+</code></pre><h3 id=hasEdition>cr:hasEdition</h3><pre tabindex=0><code>cr:hasEdition
+    a owl:ObjectProperty ;
+    rdfs:label &#34;has edition&#34;@en ;
+    rdfs:comment &#34;An edition of an event in one of its series.&#34;@en ;
+    rdfs:domain cr:Event ;
+    rdfs:range cr:Edition .
+</code></pre><h3 id=editionOf>cr:editionOf</h3><pre tabindex=0><code>cr:editionOf
+    a owl:ObjectProperty ;
+    rdfs:label &#34;edition of&#34;@en ;
+    rdfs:comment &#34;The series of an edition.&#34;@en ;
+    rdfs:domain cr:Edition ;
+    rdfs:range cr:Series .
+</code></pre><h3 id=editionNumber>cr:editionNumber</h3><pre tabindex=0><code>cr:editionNumber
+    a owl:DatatypeProperty ;
+    rdfs:label &#34;edition number&#34;@en ;
+    rdfs:comment &#34;The number of an edition in its series.&#34;@en ;
+    rdfs:domain cr:Edition ;
+    rdfs:range xsd:integer .
+</code></pre><h3 id=eventType>cr:eventType</h3><pre tabindex=0><code>cr:eventType
+    a owl:ObjectProperty ;
+    rdfs:label &#34;event type&#34;@en ;
+    rdfs:comment &#34;The type of an event, as a class of AEON: academic conference (AEON_0000103), workshop (AEON_0000121), symposium (AEON_0000113), congress (AEON_0000123), colloquium (AEON_0000101), forum (AEON_0000105), seminar (AEON_0000109), tutorial (AEON_0000119), hackathon (AEON_0000107). The types used by ConfIDent and DataCite. A series has no type of its own.&#34;@en ;
+    rdfs:domain cr:Event .
+</code></pre><h3 id=schema-eventStatus>schema:eventStatus</h3><pre tabindex=0><code>schema:eventStatus
+    cr:label &#34;status&#34;@en ;
+    cr:comment &#34;Whether the event takes or took place as scheduled: schema:EventScheduled, EventPostponed, EventCancelled, EventRescheduled, EventMovedOnline. Cancelled and postponed events keep their identifiers.&#34;@en .
+</code></pre><h3 id=schema-eventAttendanceMode>schema:eventAttendanceMode</h3><pre tabindex=0><code>schema:eventAttendanceMode
+    cr:label &#34;attendance mode&#34;@en ;
+    cr:comment &#34;On site (schema:OfflineEventAttendanceMode), online (OnlineEventAttendanceMode) or hybrid (MixedEventAttendanceMode).&#34;@en .
+</code></pre><h3 id=schema-superEvent>schema:superEvent</h3><pre tabindex=0><code>schema:superEvent
+    cr:label &#34;part of&#34;@en ;
+    cr:comment &#34;Not used by confref directly: its subproperties cr:inSeries and cr:heldAt say which relation is meant.&#34;@en .
+</code></pre><h3 id=skos-closeMatch>skos:closeMatch</h3><pre tabindex=0><code>skos:closeMatch
+    cr:label &#34;close match&#34;@en ;
+    cr:comment &#34;On our own terms: the term of another vocabulary (AEON) that means nearly the same. The terms are not interchangeable in every application.&#34;@en .
+</code></pre><h2 id=places-dates-websites-proceedings>Places, dates, websites, proceedings</h2><p>The place, the end date, the website and the proceedings of an event in <code>ids</code> (confref-data decisions 0013, 0018).</p><h3 id=schema-location>schema:location</h3><pre tabindex=0><code>schema:location
+    cr:label &#34;place&#34;@en ;
+    cr:comment &#34;The place of the event: a Wikidata item (a city, else a region, else a country), as linked in the dataset ls-places and described in wikidata-places. Where no item was found, the name of the place as the source gives it.&#34;@en .
+</code></pre><h3 id=schema-startDate>schema:startDate</h3><pre tabindex=0><code>schema:startDate
+    cr:label &#34;start date&#34;@en ;
+    cr:comment &#34;The first day of the event (xsd:date).&#34;@en .
+</code></pre><h3 id=year>cr:year</h3><pre tabindex=0><code>cr:year
+    a owl:DatatypeProperty ;
+    rdfs:label &#34;year&#34;@en ;
+    rdfs:comment &#34;The year of the event (xsd:gYear), also where the sources give no full date.&#34;@en ;
+    rdfs:domain cr:Event ;
+    rdfs:range xsd:gYear .
+</code></pre><h3 id=schema-endDate>schema:endDate</h3><pre tabindex=0><code>schema:endDate
+    cr:label &#34;end date&#34;@en ;
+    cr:comment &#34;The last day of the event (xsd:date).&#34;@en .
+</code></pre><h3 id=schema-url>schema:url</h3><pre tabindex=0><code>schema:url
+    cr:label &#34;website&#34;@en ;
+    cr:comment &#34;The website of the series or event, as ConfIDent or Wikidata give it.&#34;@en .
+</code></pre><h3 id=proceedings>cr:proceedings</h3><pre tabindex=0><code>cr:proceedings
+    a owl:ObjectProperty ;
+    rdfs:label &#34;proceedings&#34;@en ;
+    rdfs:comment &#34;A proceedings volume with contributions of the event: a record of a source (a dblp publication, a Springer book, a Wikidata item). An event can have several volumes, and a volume can cover several events.&#34;@en ;
+    rdfs:domain cr:Event .
+</code></pre><h2 id=academic-fields-and-disciplines>Academic fields and disciplines</h2><p>Confref-data decision 0019. The fields are the concepts of the vocabulary <code>oecd-fos</code>
+(<code>https://id.confref.org/data/oecd-fos/&lt;code></code>); the disciplines are Wikidata items.</p><h3 id=field>cr:field</h3><pre tabindex=0><code>cr:field
+    a owl:ObjectProperty ;
+    rdfs:label &#34;academic field&#34;@en ;
+    rdfs:comment &#34;A field of the OECD classification of fields of science and technology (Frascati Manual, revised 2007) that the series, event or discipline belongs to: a concept of the vocabulary oecd-fos.&#34;@en .
+</code></pre><h3 id=discipline>cr:discipline</h3><pre tabindex=0><code>cr:discipline
+    a owl:ObjectProperty ;
+    rdfs:label &#34;discipline&#34;@en ;
+    rdfs:comment &#34;A discipline or research topic of the series or event, finer than its academic field: a Wikidata item.&#34;@en .
+</code></pre><h2 id=ratings>Ratings</h2><p>Confref-data decision 0020. A rating is a statement of a rating system about a series or an event at a time, kept in
+datasets of the kind <code>rating</code>, not in <code>ids</code>.</p><pre><code>&lt;https://id.confref.org/data/ratings-springer-lod/aaecc/core&gt;
+    a cr:Rating ;
+    cr:ratingOf &lt;http://lod.springer.com/data/confseries/aaecc&gt; ;
+    cr:ratingSystem &lt;https://id.confref.org/data/rating-systems/core&gt; ;
+    cr:ratingValue &quot;B&quot; ;
+    dcterms:date &quot;2017-04-06&quot;^^xsd:date .
+</code></pre><h3 id=Rating>cr:Rating</h3><pre tabindex=0><code>cr:Rating
+    a owl:Class ;
+    rdfs:label &#34;rating&#34;@en ;
+    rdfs:comment &#34;The value a rating system gives to a series or event at a time: a rank (CORE A*), a class (Qualis B1) or an indicator (h5-index).&#34;@en ;
+    rdfs:subClassOf schema:Rating .
+</code></pre><h3 id=ratingOf>cr:ratingOf</h3><pre tabindex=0><code>cr:ratingOf
+    a owl:ObjectProperty ;
+    rdfs:label &#34;rating of&#34;@en ;
+    rdfs:comment &#34;The series or event that is rated: a record of a source or a confref identifier.&#34;@en ;
+    rdfs:domain cr:Rating .
+</code></pre><h3 id=ratingSystem>cr:ratingSystem</h3><pre tabindex=0><code>cr:ratingSystem
+    a owl:ObjectProperty ;
+    rdfs:label &#34;rating system&#34;@en ;
+    rdfs:comment &#34;The ranking or indicator the rating belongs to: a concept of the vocabulary rating-systems.&#34;@en ;
+    rdfs:domain cr:Rating .
+</code></pre><h3 id=ratingValue>cr:ratingValue</h3><pre tabindex=0><code>cr:ratingValue
+    a owl:DatatypeProperty ;
+    rdfs:label &#34;rating value&#34;@en ;
+    rdfs:comment &#34;The value, as the rating system gives it (A*, B1, 12).&#34;@en ;
+    rdfs:domain cr:Rating ;
+    rdfs:subPropertyOf schema:ratingValue .
+</code></pre><h3 id=dcterms-date>dcterms:date</h3><pre tabindex=0><code>dcterms:date
+    cr:label &#34;date&#34;@en ;
+    cr:comment &#34;On a rating: the date or year the rating refers to, or the date the source took it over.&#34;@en .
+</code></pre><h2 id=identity-and-history>Identity and history</h2><p><strong>Identity.</strong> The sources state that their records are the same as others (<code>owl:sameAs</code>, identifier properties);
+confref keeps these statements as given. What confref itself states to be the same series or event is <code>cr:sameAs</code>: in
+the linksets and in the identifier set <code>ids</code> (a series or event of confref and the records of the sources it brings
+together). <code>cr:sameAs</code> is a subproperty of <code>owl:sameAs</code>.</p><p><strong>History of our identifiers.</strong> The identifiers stay stable from version to version of <code>ids</code>. When the records show
+that two identifiers stand for the same series or event, one is merged into the other (<code>cr:mergedInto</code>, the older one
+is kept); when one identifier stood for several, it is split (<code>cr:splitInto</code>); an identifier that no longer stands
+for a series or event is retired (<code>cr:retiredDate</code>). Each change is stated once, with the date of the version that
+made it. An identifier is never used again.</p><h3 id=sameAs>cr:sameAs</h3><pre tabindex=0><code>cr:sameAs
+    a owl:ObjectProperty ;
+    rdfs:label &#34;same as (confref)&#34;@en ;
+    rdfs:comment &#34;The same series or event, as stated by confref (linksets, identifier set). Statements of sources use owl:sameAs.&#34;@en ;
+    rdfs:subPropertyOf owl:sameAs .
+</code></pre><h3 id=mergedInto>cr:mergedInto</h3><pre tabindex=0><code>cr:mergedInto
+    a owl:ObjectProperty ;
+    rdfs:label &#34;merged into&#34;@en ;
+    rdfs:comment &#34;The identifier that replaces this one: both stood for the same series or event; the older one is kept.&#34;@en ;
+    rdfs:subPropertyOf dcterms:isReplacedBy .
+</code></pre><h3 id=mergeDate>cr:mergeDate</h3><pre tabindex=0><code>cr:mergeDate
+    a owl:DatatypeProperty ;
+    rdfs:label &#34;merge date&#34;@en ;
+    rdfs:comment &#34;The date of the version of the identifier set that merged this identifier.&#34;@en ;
+    rdfs:range xsd:date .
+</code></pre><h3 id=splitInto>cr:splitInto</h3><pre tabindex=0><code>cr:splitInto
+    a owl:ObjectProperty ;
+    rdfs:label &#34;split into&#34;@en ;
+    rdfs:comment &#34;The identifiers that replace this one: it stood for several series or events.&#34;@en .
+</code></pre><h3 id=splitDate>cr:splitDate</h3><pre tabindex=0><code>cr:splitDate
+    a owl:DatatypeProperty ;
+    rdfs:label &#34;split date&#34;@en ;
+    rdfs:comment &#34;The date of the version of the identifier set that split this identifier.&#34;@en ;
+    rdfs:range xsd:date .
+</code></pre><h3 id=retiredDate>cr:retiredDate</h3><pre tabindex=0><code>cr:retiredDate
+    a owl:DatatypeProperty ;
+    rdfs:label &#34;retired date&#34;@en ;
+    rdfs:comment &#34;The date of the version of the identifier set from which this identifier no longer stands for a series or event. It is not reused.&#34;@en ;
+    rdfs:range xsd:date .
+</code></pre><h3 id=owl-sameAs>owl:sameAs</h3><pre tabindex=0><code>owl:sameAs
+    cr:label &#34;same as&#34;@en ;
+    cr:comment &#34;As stated by a source: its record is the same as this resource. confref keeps these statements as given; its own identity statements are cr:sameAs.&#34;@en .
+</code></pre><h2 id=statistics-of-datasets>Statistics of datasets</h2><h3 id=currentSubjects>cr:currentSubjects</h3><pre tabindex=0><code>cr:currentSubjects
+    a owl:DatatypeProperty ;
+    rdfs:label &#34;current subjects&#34;@en ;
+    rdfs:comment &#34;In the metadata of a version of the identifier set: the number of identifiers that stand for a series or event (not merged, split or retired).&#34;@en ;
+    rdfs:range xsd:integer .
+</code></pre><h2 id=open>Open</h2><ul><li>The class of proceedings (the volumes are records of their sources for now).</li><li>Organisers of series and events.</li></ul></article></div></main><footer class=site-footer><div class=wrap><div><a class=brand href=/ aria-label="confref, home"><img src=/img/confref-mark.svg alt width=34 height=34><span class=wordmark>conf<span class=ref>ref</span></span></a><p style=margin-top:.8rem>Open identifiers for academic conferences. A project of the
+<a href=https://www.kaiec.de/>Research Group Prof. Dr. Kai Eckert</a> at the
+<a href=https://www.th-mannheim.de/>Technische Hochschule Mannheim</a>. All data CC0 unless a dataset states otherwise.</p></div><div><ul><li><a href=/datasets/>Datasets</a></li><li><a href=/identifiers/>Identifiers</a></li><li><a href=/about/>About and history</a></li><li><a href=/ontology/>Ontology</a></li><li><a href=/feedback/>Feedback</a></li></ul></div><div><ul><li><a href=/legal/>Legal notice and privacy</a></li><li>Fonts: Manrope (SIL OFL), served from this site</li><li>No cookies, no tracking</li></ul></div></div></footer></body></html>
